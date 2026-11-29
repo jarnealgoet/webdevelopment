@@ -1,0 +1,43 @@
+/* Schrijf hier je CSS. */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0e9;
+    color: #42382e;
+    margin: 0;
+}
+header {
+    background: #563b29;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #79543a;
+}
+nav ul {
+    text-align: center;
+}
+nav a {
+    color: white;
+    padding: 10px;
+}
+mouseover {
+    background: #986b47;
+}
+main {
+    width: 460px;
+    padding: 25px;
+    border-width: 2px;
+    border-color: #c9b8a5;
+    background-color: white;
+    border-radius: 15px;
+    margin: 15px;
+    :horizontal;
+}
+.status {
+    color: green;
+}
+.status, .full {
+    color: red;
+}
+/*nog altijd evenveel ruimte als de margin van de main 0 is*/
