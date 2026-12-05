@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Jarne Algoet</title>
+  <meta name="description" content="De persoonlijke website van Jarne Algoet.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f5f7fb; }
+    .hero { background: linear-gradient(135deg, #e7f1ff, #ffffff); }
+    .profile-img { max-height: 340px; object-fit: cover; }
+    .content-card { border: 0; box-shadow: 0 .25rem 1rem rgba(0,0,0,.06); }
+    footer { color: #6c757d; }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary rounded-3 mb-4" aria-label="Hoofdnavigatie">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-semibold" href="index.html">Jarne Algoet</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+      aria-controls="mainNav" aria-expanded="false" aria-label="Navigatie openen of sluiten">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="hobbys.html">Hobby's</a></li>
+        <li class="nav-item"><a class="nav-link" href="likes.html">Likes</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <header class="hero rounded-4 p-4 p-md-5 mb-4">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-7">
+      <p class="text-primary fw-semibold text-uppercase mb-2">Mijn persoonlijke website</p>
+      <h1 class="display-5 fw-bold">Welkom op mijn persoonlijke pagina</h1>
+      <p class="lead mb-0">Hallo! Ik ben Jarne Algoet. Op deze website vertel ik meer over mezelf, mijn hobby's en mijn interesses.</p>
+    </div>
+    <div class="col-lg-5">
+      <img src="images/Screenshot_20261012_153956_WhatsApp.jpg" alt = "profielfoto"/></div>
+
+  </div>
+</header>
+
+<main>
+  <div class="row g-4">
+    <section class="col-lg-7" aria-labelledby="over-mij">
+      <div class="card content-card h-100">
+        <div class="card-body p-4">
+          <h2 class="h3 card-title" id="over-mij">Over mij</h2>
+          <p>Ik ben Jarne Algoet en ik studeer toegepaste informatica aan VIVES in Kortrijk.</p>
+          <p>Neem gerust een kijkje op mijn andere pagina's om mijn hobby's en interesses te ontdekken.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="hobbys.html">Ontdek mijn hobby's</a>
+            <a class="btn btn-outline-primary" href="likes.html">Bekijk mijn likes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="col-lg-5" aria-labelledby="contact">
+      <div class="card content-card h-100">
+        <div class="card-body p-4">
+          <h2 class="h3 card-title" id="contact">Contactinformatie</h2>
+          <p class="mb-2"><strong>Naam:</strong> Jarne Algoet</p>
+          <p class="mb-0"><strong>E-mail:</strong>
+            <a href="mailto:jarne.algoet@email.com">jarne.algoet@email.com</a>
+          </p>
+          <p class="form-text mt-3 mb-0">Tip: zet je privé-adres en telefoonnummer niet op een publiek toegankelijke website.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+    <footer class="text-center small border-top pt-3 mt-5">
+      <p class="mb-0">&copy; 2026 Jarne Algoet. Alle rechten voorbehouden.</p>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

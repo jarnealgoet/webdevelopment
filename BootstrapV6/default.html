@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Title</title>
+    <style>
+        .box {
+            background-color: red;
+            height: 200px;
+            border: 1px solid black;
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<!--
+    Bootstrap breakpoints
+
+    xs  = Extra small  : < 576px
+    sm  = Small        : >= 576px
+    md  = Medium       : >= 768px
+    lg  = Large        : >= 992px
+    xl  = Extra large  : >= 1200px
+    xxl = Extra extra  : >= 1400px
+-->
+<div class ="container">
+    <div class="row g-5">
+        <div class="box col">1</div>
+        <div class="box col">2</div>
+
+    </div>
+
+    <div class="row">
+        <div class="box col-3">1</div>
+        <div class="box col-9">2 </div>
+    </div>
+
+    <div class="row">
+        <div class="box md:col-3 lg:col-5">1</div>
+        <div class="box md:col-5 lg:col-2">2</div>
+        <div class="box md:col-4 lg:col-5">3</div>
+    </div>
+    <i class="bi bi-alarm"></i>
+<!--    Bootstrap 6 - Gutters (gap)-->
+
+<!--    Klasse          Horizontale gap    Verticale gap-->
+<!--    &#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;-->
+<!--    row (default)   24px               0px-->
+<!--    row g-0          0px               0px-->
+<!--    row g-3         16px              16px-->
+<!--    row g-4         24px              24px-->
+<!--    row gy-4        24px              24px-->
+
+<!--    g-*  : horizontale en verticale tussenruimte-->
+<!--    gx-* : horizontale tussenruimte-->
+<!--    gy-* : verticale tussenruimte-->
+
+<!--    Waarden gebaseerd op 1rem = 16px.-->
+<!--    Gutters gelden binnen dezelfde row,-->
+<!--    niet tussen afzonderlijke row-elementen.-->
+<!--    &ndash;&gt;-->
+
+
+
+
+</div>
+</body>
+</html>
