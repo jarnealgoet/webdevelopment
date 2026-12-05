@@ -1,0 +1,21 @@
+.box {
+    min-height: 120px;
+    border: 3px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Lichte grijstint */
+.box.light {
+    background-color: #e2e6ea;
+    color: #333;
+}
+
+/* Donkerdere grijstint */
+.box.dark {
+    background-color: #adb5bd;
+    color: #fff;
+}
