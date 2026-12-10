@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>flexcontainer</title>
+    <style>
+        .box1{background:green;}
+        .box2{background:blue;}
+        .box3{background:red;}
+        .box4{background:magenta;}
+        .box5{background:yellow;}
+        .box6{background:pink;}
+
+        .container{
+            display:flex;
+            border: 3px solid black;
+            /*enkel de child worden flex elementen*/
+            /*flex-wrap: wrap;*/
+            /* flex-direction: row; = default */
+            /*flex-direction: column;*/
+        }
+        .box{
+            font-size:4em;
+            padding: 15px;
+            flex: 0 1 auto; /*default, (de eerste waarde) bepaalt als het element mag groeien(grow),
+            de tweede bepaalt dat hij niet mag groeien (krimpen), de derde bepaalt de initiële grootte (hoe groot ben jij?*/
+            width: 200px;
+        }
+        .boxA{
+            font-size:4em;
+            padding: 15px;
+            flex: 1 1 auto;
+            width: 120px;
+        }
+        .boxB{
+            font-size:4em;
+            padding: 15px;
+            flex: 5 1 auto; /* u mag proportioneel 5 keer meer groeien dan waarde 1*/
+            width: 120px;
+        }
+    </style>
+</head>
+<body>
+<div class = "container">
+    <div class = "boxA box1">One</div>
+    <div class = "boxB box2">two</div>
+    <div class = "boxA box3">three</div>
+    <div class = "boxA box4">four</div>
+    <div class = "boxA box5">five</div>
+    <div class = "boxA box6">six</div>
+</div>
+</body>
+</html>
