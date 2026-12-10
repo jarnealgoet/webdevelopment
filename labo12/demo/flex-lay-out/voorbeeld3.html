@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body {
+            padding: 0;
+            width: 90%;
+            margin: 0 auto;
+
+        }
+
+        p {
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            background-color: lightsteelblue;
+        }
+
+        main {
+            min-height: 200px;
+            display: flex;
+        }
+
+        #left {
+            background-color: lightblue;
+            /*width: 75%;*/
+            /*flex: 0 1 auto;*/
+            flex: 75%; /*kortere versie van twee bovenstaande*/
+        }
+
+        #right {
+            background-color: lightcoral;
+            width: 25%;
+            flex: 0 1 auto;
+        }
+
+        footer {
+            text-align: center;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <p>blablabla</p>
+    <p>blablabla</p>
+</header>
+
+<main>
+    <section id="left">
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+    </section>
+
+    <section id="right">
+        <p>promotie</p>
+        <p>promotie</p>
+    </section>
+</main>
+
+<footer>
+    <p>blablabla</p>
+</footer>
+</body>
+</html>

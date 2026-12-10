@@ -1,0 +1,92 @@
+
+html {
+    background-color: #333;
+    font-family: Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 10px;
+    padding: 5px;
+}
+
+header, footer {
+    background-color: #ddaa00;
+    padding: 10px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    padding: 5px;
+    background-color: #ccc;
+    gap: 5px;
+}
+
+nav a {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    padding: 8px;
+    color: grey;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+    padding: 10px;
+    gap: 10px;
+}
+
+main div {
+    background-color: white;
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+main p {
+    font-size: 12px;
+    text-align: left;
+}
+
+main a {
+    display: block;
+    border: 1px solid #ccc;
+    padding: 8px;
+    color: grey;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+footer {
+    font-size: 12px;
+}
+
+/* Scherm groter dan of gelijk aan 700px */
+@media (min-width: 700px) {
+    main {
+        flex-direction: row;
+    }
+}
+
+
+
