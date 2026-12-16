@@ -1,0 +1,92 @@
+
+section div {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 3em;
+    border: 10px solid white;
+}
+
+/* specific item styles */
+
+.item-1 {
+    background: #b03532;
+}
+.item-2 {
+    background: #33a8a5;
+}
+.item-3 {
+    background: #30997a;
+}
+.item-4 {
+    background: #6a478f;
+}
+.item-5 {
+    background: #da6f2b;
+}
+.item-6 {
+    background: #3d8bb1;
+}
+.item-7 {
+    background: #e03f3f;
+}
+.item-8 {
+    background: #59a627;
+}
+.item-9 {
+    background: #4464a1;
+}
+*{
+    box-sizing: border-box;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* smartphone*/
+section > div {
+    flex-basis: 100%;
+}
+
+/* Tablet */
+@media (min-width: 576px) {
+    .item-2, .item-4,
+    .item-5, .item-7,
+    .item-8, .item-9 {
+        flex-basis: 50%;
+    }
+
+    .item-1, .item-3, .item-6 {
+        flex-basis: 100%;
+    }
+    /*    Standaard heeft ieder element order: 0. Wanneer alle elementen */
+    /*dezelfde order-waarde hebben, worden ze weergegeven in de volgorde van de HTML.*/
+    /* Element 9 op de eerste plaats */
+    .item-9 {
+        order: -1; /* Vóór de standaardelementen*/
+    }
+
+    /* Element 1 op de laatste plaats */
+    .item-1 {
+        order: 1;  /*Na de standaardelementen*/
+    }
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .item-1, .item-3,
+    .item-4, .item-6,
+    .item-7, .item-9 {
+        flex-basis: 25%;
+    }
+
+    .item-2, .item-5, .item-8 {
+        flex-basis: 50%;
+    }
+
+    /* Oorspronkelijke volgorde herstellen */
+    .item-1, .item-9 {
+        order: 0;
+    }
+}
