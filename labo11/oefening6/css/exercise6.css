@@ -1,0 +1,68 @@
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3px;
+}
+
+main .block {
+    padding: 20px;
+    color: white;
+    font-size: 4em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.block.block1 {
+    grid-area: b1;
+    background-color: #b52e68;
+}
+
+.block.block2 {
+    grid-area: b2;
+    background-color: #7774a8;
+}
+
+.block.block3 {
+    grid-area: b3;
+    background-color: #8196c7;
+}
+
+.block.block4 {
+    grid-area: b4;
+    background-color: #83c9d0;
+}
+
+/* Breder dan 320 pixels: volgorde 2, 1, 3, 4 */
+@media (min-width: 320px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "b2"
+            "b1"
+            "b3"
+            "b4";
+    }
+}
+
+/* Breder dan 772 pixels: volgorde 1, 3, 2, 4 */
+@media (min-width: 772px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "b1"
+            "b3"
+            "b2"
+            "b4";
+    }
+}
+
+/* Breder dan 992 pixels: 1, dan 2, dan 3 en 4 (4 is dubbel zo groot als 3) */
+@media (min-width: 992px) {
+    main {
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "b1 b1"
+            "b2 b2"
+            "b3 b4";
+    }
+}
